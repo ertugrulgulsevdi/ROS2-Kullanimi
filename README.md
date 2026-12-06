@@ -29,7 +29,7 @@ Sistem, modülerlik gereği iki bağımsız ROS 2 Python node'una ayrılmıştı
 
 1. **`telemetry_node` (Subscriber — 1 Hz):**  
    `/fmu/out/vehicle_local_position(_v1)` ve `/fmu/out/vehicle_status(_v1)` topic'lerini dinleyerek uçağın `ARM` durumunu, uçuş modunu, konumunu $(N, E)$, irtifasını $(-z)$ ve hızını canlı olarak raporlar.
-2. **`fixed_wing_controller` (Publisher & Subscriber — 10 Hz):**  
+2. **`fixed_wing_controller` (Publisher & Subscriber — 5 Hz):**  
    `/fmu/in/offboard_control_mode`, `/fmu/in/trajectory_setpoint` ve `/fmu/in/vehicle_command` topic'leri üzerinden `INIT → TAKEOFF → OFFBOARD_MISSION` durum makinesini yöneterek otonom uçuşu yürütür.
 
 ```text
